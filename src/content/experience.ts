@@ -14,15 +14,15 @@ export type LogEntry = {
 export const experience: LogEntry[] = [
   {
     // Hidden until the owner wants to announce the new role. Remove `hidden` to show it as the lead card again.
-    hidden: true,
+    current: true,
     period: 'from December 2026',
-    role: 'API Engineer',
+    role: 'Software Engineer - API',
     org: 'East West Banking Corporation',
     start: '2026-12',
-    focus: 'Backend & site reliability · Azure',
+    focus: 'Backend & Azure',
     description: 'Building backend APIs on Azure and keeping them fast, observable and up.',
   },
-  { current: true, period: '2025 – now', role: 'Software Test Engineer', org: 'East West Banking Corporation' },
+  { period: '2025 – 2026', role: 'Software Test Engineer', org: 'East West Banking Corporation' },
   { period: '2025', role: 'Software QA Tester', org: 'East West Banking Corporation' },
   { period: '2024 – 2025', role: '4th-Year Representative', org: 'Junior Philippine Computer Society' },
   { period: '2021 – 2025', role: 'BS Computer Science', org: 'Our Lady of Fatima University' },
